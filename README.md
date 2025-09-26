@@ -26,7 +26,3 @@ It explores a small dataset of songs and looks at features like **danceability, 
 - Replace the sample CSV with real Spotify data from the API or Kaggle.
 - Save plots as images and include them here.
 - Try turning the analysis into an interactive Streamlit dashboard.
-
----
-
-💡 This is just the starting point of my journey into data science. More to come!
